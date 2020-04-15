@@ -2,4 +2,4 @@
 
 * [Home](Home)
 * Sub links
-* * [First page of wiki](First-Page)
+** [First page of wiki](First-Page)
